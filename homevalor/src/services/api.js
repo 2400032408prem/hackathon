@@ -1,5 +1,6 @@
 const API_BASE_URL = 'http://localhost:5002/api';
 
+
 class ApiService {
   constructor() {
     this.token = localStorage.getItem('token');
